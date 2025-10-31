@@ -1,0 +1,9 @@
+fastmcp
+psycopg2-binary
+pandas
+streamlit
+httpx
+langchain
+langchain_groq
+langchain_mcp_adapters
+langgraph
