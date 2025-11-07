@@ -5,11 +5,11 @@ import psycopg2.extras
 
 def get_connection():
     return psycopg2.connect(
-        dbname="postgres",
-        user="postgres",
-        password="3162513",
-        host="localhost",
-        port="5432"
+        dbname="YOUR_DB_NAME",
+        user="YOUR_DB_USER",
+        password="YOUR_DB_PASSWORD",
+        host="YOUR_DB_HOST",
+        port="YOUR_DB_PORT"
     )
 
 def execute_query(query):

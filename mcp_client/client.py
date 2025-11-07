@@ -1,5 +1,5 @@
-# mcp_client/client.py
 
+import sys, os
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 from langchain_mcp_adapters.tools import load_mcp_tools
@@ -13,10 +13,11 @@ client = ChatGroq(
     api_key="YOUR_GROQ_API_KEY"
 )
 
-import os
+# ✅ Use sys.executable (to run with the same venv)
+# ✅ Use correct new server path
 server_params = StdioServerParameters(
-    command="python",
-    args=[os.path.abspath("C:/Users/VH0000805/Downloads/Training/08-10-2025 (Text-to-SQL)/mcp_server/server.py")],
+    command=sys.executable,
+    args=[os.path.abspath("YOUR_MCP_SERVER_PATH/mcp_server/main.py")],
 )
 
 async def run_agent(user_input: str):
